@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BarberPro | Barbearia Premium</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">BARBER<span>PRO</span></div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#agendamento">Agendamento</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <a href="#agendamento" class="btn-header">Agendar agora</a>
+</header>
+
+<section class="hero" id="inicio">
+
+    <div class="hero-content">
+
+        <span class="tag">BARBEARIA PREMIUM</span>
+
+        <h1>
+            Seu estilo merece
+            <span>exclusividade.</span>
+        </h1>
+
+        <p>
+            Muito mais que um corte. Uma experiência de
+            sofisticação, personalidade e cuidado.
+        </p>
+
+        <a href="#servicos" class="btn-primary">
+            CONHEÇA NOSSOS SERVIÇOS
+        </a>
+
+    </div>
+
+</section>
+
+<section class="services" id="servicos">
+
+    <span class="tag">EXPERIÊNCIA EXCLUSIVA</span>
+
+    <h2>NOSSOS SERVIÇOS</h2>
+
+    <p class="description">
+        Excelência em cada detalhe. Escolha seu próximo visual.
+    </p>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <div class="service-icon">✂</div>
+            <h3>Corte Masculino</h3>
+            <p>Cortes modernos, degradê e acabamento premium.</p>
+            <span class="price">R$ 90,00</span>
+            <span class="duration">45 minutos</span>
+            <a href="#agendamento" class="btn-service">Agendar</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">♛</div>
+            <h3>Barba Premium</h3>
+            <p>Modelagem, toalha quente e tratamento especial.</p>
+            <span class="price">R$ 70,00</span>
+            <span class="duration">40 minutos</span>
+            <a href="#agendamento" class="btn-service">Agendar</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">💈</div>
+            <h3>Corte + Barba</h3>
+            <p>Uma transformação completa para seu visual.</p>
+            <span class="price">R$ 150,00</span>
+            <span class="duration">90 minutos</span>
+            <a href="#agendamento" class="btn-service">Agendar</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🎨</div>
+            <h3>Coloração de Cabelo</h3>
+            <p>Coloração profissional com acabamento sofisticado.</p>
+            <span class="price">A partir de R$ 250,00</span>
+            <span class="duration">90 a 120 minutos</span>
+            <a href="#agendamento" class="btn-service">Agendar</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">✨</div>
+            <h3>Luzes</h3>
+            <p>Técnica personalizada para iluminar e transformar seu visual.</p>
+            <span class="price">A partir de R$ 450,00</span>
+            <span class="duration">120 a 180 minutos</span>
+            <a href="#agendamento" class="btn-service">Agendar</a>
+        </div>
+
+        <div class="service-card destaque">
+            <div class="service-icon">👑</div>
+            <span class="premium-label">EXPERIÊNCIA VIP</span>
+            <h3>Transformação Completa</h3>
+            <p>Corte, barba e tratamento personalizado.</p>
+            <span class="price">R$ 350,00</span>
+            <span class="duration">120 minutos</span>
+            <a href="#agendamento" class="btn-service">Agendar</a>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="booking" id="agendamento">
+
+    <span class="tag">RESERVE SEU MOMENTO</span>
+
+    <h2>AGENDAMENTO</h2>
+
+    <p class="description">
+        Escolha seu serviço e solicite seu horário.
+    </p>
+
+    <form id="bookingForm">
+
+        <label>Nome completo</label>
+        <input type="text" placeholder="Seu nome" required>
+
+        <label>E-mail</label>
+        <input type="email" placeholder="Seu e-mail" required>
+
+        <label>Telefone</label>
+        <input type="tel" placeholder="(00) 00000-0000" required>
+
+        <label>Serviço</label>
+        <select required>
+            <option value="">Selecione um serviço</option>
+            <option>Corte Masculino - R$ 90</option>
+            <option>Barba Premium - R$ 70</option>
+            <option>Corte + Barba - R$ 150</option>
+            <option>Coloração - A partir de R$ 250</option>
+            <option>Luzes - A partir de R$ 450</option>
+            <option>Transformação Completa - R$ 350</option>
+        </select>
+
+        <label>Data desejada</label>
+        <input type="date" required>
+
+        <label>Horário desejado</label>
+        <select required>
+            <option value="">Selecione</option>
+            <option>09:00</option>
+            <option>10:00</option>
+            <option>11:00</option>
+            <option>13:00</option>
+            <option>14:00</option>
+            <option>15:00</option>
+            <option>16:00</option>
+            <option>17:00</option>
+        </select>
+
+        <button type="submit" class="btn-primary">
+            SOLICITAR AGENDAMENTO
+        </button>
+
+    </form>
+
+</section>
+
+<footer id="contato">
+
+    <div class="logo">BARBER<span>PRO</span></div>
+
+    <p>Excelência, estilo e exclusividade.</p>
+
+    <p>© 2026 BarberPro - Todos os direitos reservados.</p>
+
+</footer>
+
+</body>
+</html>
